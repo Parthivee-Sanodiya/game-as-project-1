@@ -1,6 +1,7 @@
 import random
 
 '''
+MY FIRST PYTHON PROJECT
 stone = 1
 paper = 2 
 scissor = 3
